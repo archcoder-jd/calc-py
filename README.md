@@ -1,6 +1,6 @@
 # calc-py
 
-A desktop calculator built with Python and Tkinter. Click the buttons or use your keyboard, and look back at your calculations from the past 7 days.
+A desktop calculator built with Python and Tkinter. Click the buttons or use your keyboard to look back at your calculations from the past 7 days.
 
 ## Features
 
